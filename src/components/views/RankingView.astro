@@ -1,0 +1,21 @@
+---
+import "@styles/views/ranking.css";
+import RankingIsland from "@components/ranking/RankingIsland.tsx";
+import PodiumScene from "@components/ranking/PodiumScene.tsx";
+import FlagRibbon from "@components/common/FlagRibbon.astro";
+---
+
+<section class="view-ranking" data-section="ranking">
+  <FlagRibbon section="ranking" />
+  <div class="view-ranking__inner">
+    <h1 class="view-ranking__title">Ranking</h1>
+    <PodiumScene client:only="react" />
+    <RankingIsland client:load />
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/rankingMotion").then(({ initRankingMotion }) => {
+    initRankingMotion();
+  });
+</script>

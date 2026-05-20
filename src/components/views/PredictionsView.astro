@@ -1,0 +1,27 @@
+---
+import "@styles/views/predicciones.css";
+import PredictionWizardIsland from "@components/predictions/PredictionWizardIsland.tsx";
+import FlagRibbon from "@components/common/FlagRibbon.astro";
+---
+
+<section class="view-predicciones" data-section="predicciones">
+  <div class="view-predicciones__grid"></div>
+  <FlagRibbon section="predicciones" />
+
+  <div class="view-predicciones__inner">
+    <header class="view-predicciones__header">
+      <h1 class="view-predicciones__title">Predicciones</h1>
+      <p class="view-predicciones__subtitle">
+        72 partidos · 12 grupos · 48 selecciones · 1 trofeo
+      </p>
+    </header>
+
+    <PredictionWizardIsland client:only="react" />
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/prediccionesMotion").then(({ initPrediccionesMotion }) => {
+    initPrediccionesMotion();
+  });
+</script>

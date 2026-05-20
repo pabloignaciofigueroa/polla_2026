@@ -1,0 +1,15 @@
+---
+interface Props {
+  name: string;
+  alias: string;
+  initials: string;
+  color: string;
+}
+const { name, alias, initials, color } = Astro.props;
+---
+
+<div class="character-card">
+  <div class="character-card__avatar" style={`background: linear-gradient(180deg, ${color} 0%, #1a0a02 100%);`}>{initials}</div>
+  <div class="character-card__name">{name}</div>
+  <div class="character-card__alias">{alias}</div>
+</div>

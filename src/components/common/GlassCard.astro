@@ -1,0 +1,18 @@
+---
+interface Props { padded?: boolean; class?: string; }
+const { padded = true, class: className = "" } = Astro.props;
+---
+
+<div class={`glass-card${padded ? " glass-card--padded" : ""} ${className}`}>
+  <slot />
+</div>
+
+<style>
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--r-lg);
+    backdrop-filter: blur(12px);
+  }
+  .glass-card--padded { padding: var(--sp-5); }
+</style>

@@ -1,0 +1,36 @@
+---
+import "@styles/views/partido-fecha.css";
+import MatchDayHero from "@components/match-day/MatchDayHero.astro";
+import StadiumPanel from "@components/match-day/StadiumPanel.astro";
+import KeyPlayerPanel from "@components/match-day/KeyPlayerPanel.astro";
+import StadiumScene from "@components/match-day/StadiumScene.tsx";
+import CountdownIsland from "@components/match-day/CountdownIsland.tsx";
+import FlagRibbon from "@components/common/FlagRibbon.astro";
+import { getFeaturedMatch } from "@data/worldcup/matches";
+
+const featured = getFeaturedMatch();
+---
+
+<section class="view-partido-fecha" data-section="partido-fecha">
+  <FlagRibbon section="partido-fecha" />
+  <div class="view-partido-fecha__inner">
+    <h1 class="view-partido-fecha__title">Partido de la fecha</h1>
+
+    <MatchDayHero />
+
+    <CountdownIsland kickoffISO={featured.kickoffAt} client:load />
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--sp-4);">
+      <StadiumPanel />
+      <KeyPlayerPanel />
+    </div>
+
+    <StadiumScene client:only="react" />
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/partidoFechaMotion").then(({ initPartidoFechaMotion }) => {
+    initPartidoFechaMotion();
+  });
+</script>

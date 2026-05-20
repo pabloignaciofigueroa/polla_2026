@@ -1,0 +1,175 @@
+/* ============================================================================
+   POLLA MUNDIALERA SECPLAN 2026 — DESIGN TOKENS
+   Paleta por sección + tipografía + spacing + curvas de easing.
+   ============================================================================ */
+
+:root {
+  /* ---------- Tipografía ---------- */
+  --font-display: "Bebas Neue", "Anton", "Impact", system-ui, sans-serif;
+  --font-ui: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  --font-arcade: "Press Start 2P", "Bebas Neue", system-ui, sans-serif;
+
+  --fs-xs: clamp(0.72rem, 0.7rem + 0.1vw, 0.8rem);
+  --fs-sm: clamp(0.85rem, 0.8rem + 0.2vw, 0.95rem);
+  --fs-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --fs-lg: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
+  --fs-xl: clamp(1.6rem, 1.4rem + 1vw, 2.2rem);
+  --fs-2xl: clamp(2.2rem, 1.8rem + 2vw, 3.6rem);
+  --fs-3xl: clamp(3rem, 2.4rem + 3vw, 5rem);
+  --fs-mega: clamp(4rem, 3rem + 6vw, 9rem);
+
+  --lh-tight: 1.05;
+  --lh-snug: 1.2;
+  --lh-base: 1.5;
+  --lh-loose: 1.75;
+
+  --ls-tight: -0.02em;
+  --ls-base: 0;
+  --ls-wide: 0.08em;
+  --ls-mega: 0.18em;
+
+  /* ---------- Color base ---------- */
+  --c-bg-deep: #07090d;
+  --c-bg-elevated: #0e1218;
+  --c-bg-card: rgba(255, 255, 255, 0.04);
+  --c-bg-card-strong: rgba(255, 255, 255, 0.08);
+  --c-fg: #f5f5f7;
+  --c-fg-muted: #b6bac4;
+  --c-fg-dim: #6c707a;
+  --c-border: rgba(255, 255, 255, 0.08);
+  --c-border-strong: rgba(255, 255, 255, 0.18);
+
+  /* Acentos universales */
+  --c-gold: #ffd166;
+  --c-gold-deep: #c49a2a;
+  --c-trophy: #ffe082;
+  --c-grass: #1c8c3b;
+  --c-grass-deep: #0d4f1f;
+  --c-blood: #ff3b3b;
+  --c-electric: #00e5ff;
+  --c-violet: #7c3aed;
+
+  /* ---------- Paleta por sección ----------
+     Cada sección define: bg-primary, bg-secondary, accent, glow, ink.
+     Las views consumen estas variables vía .view-{section}.
+  */
+
+  /* INICIO — verde cancha + dorado copa */
+  --home-bg-primary: #0d4f1f;
+  --home-bg-secondary: #1c8c3b;
+  --home-accent: #ffd166;
+  --home-glow: rgba(255, 209, 102, 0.55);
+  --home-ink: #f5f5f7;
+
+  /* PREDICCIONES — dorado/naranjo arcade */
+  --pred-bg-primary: #2a1407;
+  --pred-bg-secondary: #ff7a1a;
+  --pred-accent: #ffd166;
+  --pred-glow: rgba(255, 122, 26, 0.6);
+  --pred-ink: #fff8e7;
+
+  /* REGLAS — violeta/azul profundo */
+  --rules-bg-primary: #160a3a;
+  --rules-bg-secondary: #4c2ed4;
+  --rules-accent: #c084fc;
+  --rules-glow: rgba(192, 132, 252, 0.55);
+  --rules-ink: #f3e8ff;
+
+  /* ESTADÍSTICAS — azul data center */
+  --stats-bg-primary: #06122a;
+  --stats-bg-secondary: #1f4ed8;
+  --stats-accent: #00e5ff;
+  --stats-glow: rgba(0, 229, 255, 0.5);
+  --stats-ink: #dbeafe;
+
+  /* PARTIDO FECHA — rojo/azul enfrentamiento */
+  --match-bg-primary: #1a0408;
+  --match-bg-secondary: #d11149;
+  --match-accent-a: #ff3b3b;
+  --match-accent-b: #1f4ed8;
+  --match-glow: rgba(255, 59, 59, 0.5);
+  --match-ink: #ffe8eb;
+
+  /* RANKING — dorado competitivo */
+  --rank-bg-primary: #1a1305;
+  --rank-bg-secondary: #8b6914;
+  --rank-accent: #ffd700;
+  --rank-glow: rgba(255, 215, 0, 0.6);
+  --rank-ink: #fff8dc;
+
+  /* ADMIN — gris técnico */
+  --admin-bg-primary: #14171c;
+  --admin-bg-secondary: #2a2f3a;
+  --admin-accent: #6ee7b7;
+  --admin-glow: rgba(110, 231, 183, 0.4);
+  --admin-ink: #e5e7eb;
+
+  /* EQUIPOS — álbum mundialero (verde cancha + dorado copa) */
+  --equipos-bg-primary: #0a3a17;
+  --equipos-bg-secondary: #1c8c3b;
+  --equipos-accent: #ffd166;
+  --equipos-glow: rgba(255, 209, 102, 0.55);
+  --equipos-ink: #fff8e7;
+
+  /* ---------- Spacing ---------- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+  --sp-10: 8rem;
+
+  /* ---------- Radios ---------- */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* ---------- Sombras ---------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 24px var(--glow, var(--c-gold));
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* ---------- Curvas de easing (sincronizadas con GSAP) ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.83, 0, 0.17, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-arcade: cubic-bezier(0.22, 1.6, 0.36, 1);
+
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 600ms;
+  --dur-cinematic: 1200ms;
+
+  /* ---------- Z-index ---------- */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-topbar: 100;
+  --z-overlay: 1000;
+  --z-modal: 1100;
+  --z-toast: 1200;
+
+  /* ---------- Layout ---------- */
+  --topbar-h: 68px;
+  --content-max: 1280px;
+  --content-padding-x: clamp(1rem, 4vw, 3rem);
+}
+
+/* Modo reducido de movimiento — accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+    --dur-cinematic: 0ms;
+  }
+}

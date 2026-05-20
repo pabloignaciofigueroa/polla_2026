@@ -1,0 +1,59 @@
+---
+import "@styles/views/estadisticas.css";
+import AutoFillExplanation from "@components/stats/AutoFillExplanation.astro";
+import DataCenterIsland from "@components/stats/DataCenterIsland.tsx";
+import FlagRibbon from "@components/common/FlagRibbon.astro";
+---
+
+<section class="view-estadisticas" data-section="estadisticas">
+  <div class="view-estadisticas__grid"></div>
+  <FlagRibbon section="estadisticas" />
+
+  <div class="view-estadisticas__inner">
+    <header class="view-estadisticas__hero">
+      <p class="view-estadisticas__eyebrow">Centro de ayuda</p>
+      <h1 class="view-estadisticas__title">Estadisticas simples</h1>
+      <p class="view-estadisticas__subtitle">
+        Usa estas pistas para completar tus marcadores sin sobrepensarlo. No es una verdad absoluta:
+        es una brujula para jugar mejor.
+      </p>
+    </header>
+
+    <div class="stats-friendly-strip">
+      <div class="stats-friendly-card">
+        <strong>1</strong>
+        <span>Mira quien aparece mejor parado.</span>
+      </div>
+      <div class="stats-friendly-card">
+        <strong>X</strong>
+        <span>Detecta partidos cerrados o con empate probable.</span>
+      </div>
+      <div class="stats-friendly-card">
+        <strong>2</strong>
+        <span>Elige si confias en la estadistica o en tu corazonada.</span>
+      </div>
+    </div>
+
+    <AutoFillExplanation />
+
+    <DataCenterIsland client:load />
+
+    <div class="data-panel">
+      <div class="data-panel__header">
+        <span class="data-panel__title">Que viene despues</span>
+        <span class="data-panel__status">mas ayuda</span>
+      </div>
+      <p>
+        Mas adelante podemos sumar tendencias por grupo, partidos con mas empates,
+        marcadores favoritos de la comunidad y comparaciones entre modo manual,
+        random y sugerido.
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/estadisticasMotion").then(({ initEstadisticasMotion }) => {
+    initEstadisticasMotion();
+  });
+</script>

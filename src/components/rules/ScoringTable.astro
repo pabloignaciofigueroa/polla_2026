@@ -1,0 +1,22 @@
+---
+import { SCORING_RULES } from "@data/rules/scoringRules";
+---
+
+<table class="scoring-table">
+  <thead>
+    <tr>
+      <th>Tipo de acierto</th>
+      <th>Descripción</th>
+      <th style="text-align:right">Puntos</th>
+    </tr>
+  </thead>
+  <tbody>
+    {SCORING_RULES.map((r) => (
+      <tr>
+        <td>{r.label}</td>
+        <td>{r.description}</td>
+        <td>{r.points}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

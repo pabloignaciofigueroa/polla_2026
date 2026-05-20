@@ -1,0 +1,37 @@
+---
+import { getFeaturedMatch } from "@data/worldcup/matches";
+import { getTeam } from "@data/worldcup/teams";
+import { getStadium } from "@data/worldcup/stadiums";
+
+const match = getFeaturedMatch();
+const home = getTeam(match.homeTeamId)!;
+const away = getTeam(match.awayTeamId)!;
+const stadium = getStadium(match.venueId);
+const date = new Date(match.kickoffAt);
+const dateStr = date.toLocaleDateString("es-CL", { weekday: "long", day: "numeric", month: "long" });
+const timeStr = date.toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit" });
+---
+
+<div class="vs-card">
+  <div class="vs-card__team">
+    <img class="vs-card__flag" src={`/flags/${home.id}.png`} alt={`Bandera de ${home.name}`} loading="eager" decoding="async" />
+    <div class="vs-card__name">{home.name}</div>
+  </div>
+  <div class="vs-card__vs">VS</div>
+  <div class="vs-card__team">
+    <img class="vs-card__flag" src={`/flags/${away.id}.png`} alt={`Bandera de ${away.name}`} loading="eager" decoding="async" />
+    <div class="vs-card__name">{away.name}</div>
+  </div>
+</div>
+
+<div style="display:flex; flex-direction: column; gap: var(--sp-2); align-items:center; padding: var(--sp-4); background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--r-md);">
+  <span style="font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: var(--ls-mega); text-transform:uppercase; color: rgba(255,232,235,0.6);">Próximo partido destacado</span>
+  <span style="font-family: var(--font-display); font-size: var(--fs-lg); letter-spacing: var(--ls-wide); text-transform:uppercase;">
+    {dateStr} · {timeStr} hrs (Chile)
+  </span>
+  {stadium && (
+    <span style="color: rgba(255,232,235,0.78); font-size: var(--fs-sm);">
+      {stadium.name} · {stadium.city}, {stadium.country}
+    </span>
+  )}
+</div>

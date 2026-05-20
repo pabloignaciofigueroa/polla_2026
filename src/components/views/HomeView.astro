@@ -1,0 +1,90 @@
+---
+import "@styles/views/home.css";
+import TrophyIntro from "@components/intro/TrophyIntro.astro";
+import { TEAMS } from "@data/worldcup/teams";
+
+const titleWords = ["POLLA", "MUNDIALERA"];
+const accentWord = "SECPLAN 2026";
+
+function splitLetters(word: string) {
+  return Array.from(word).map((ch, idx) => ({ ch, idx }));
+}
+
+const tickerTeams = TEAMS.slice(0, 24);
+---
+
+<section class="view-home" data-section="home">
+  <div class="view-home__pitch"></div>
+  <div class="view-home__spotlights"></div>
+  <canvas class="view-home__particles"></canvas>
+
+  <div class="view-home__stats">
+    <div class="view-home__stat-row"><span>SELECCIONES</span><strong>48</strong></div>
+    <div class="view-home__stat-row"><span>GRUPOS A–L</span><strong>12</strong></div>
+    <div class="view-home__stat-row"><span>PARTIDOS FASE GRUPOS</span><strong>72</strong></div>
+    <div class="view-home__stat-row"><span>SEDES</span><strong>16</strong></div>
+  </div>
+
+  <div class="view-home__inner">
+    <div class="view-home__copy">
+      <span class="view-home__eyebrow">SECPLAN · 2026</span>
+
+      <h1 class="view-home__title">
+        {titleWords.map((word) => (
+          <span class="view-home__title-word">
+            {splitLetters(word).map(({ ch }) => (
+              <span class="view-home__title-letter">{ch}</span>
+            ))}
+            <span class="view-home__title-letter">&nbsp;</span>
+          </span>
+        ))}
+        <span class="view-home__title-word view-home__title-word--accent">
+          {splitLetters(accentWord).map(({ ch }) => (
+            <span class="view-home__title-letter">{ch === " " ? " " : ch}</span>
+          ))}
+        </span>
+      </h1>
+
+      <p class="view-home__subtitle">
+        El Mundial es solo una excusa.<br />
+        Predice 72 marcadores, elige tu personaje arcade, bloquea tus apuestas
+        y desbloquea las predicciones de los demás. Que gane el más mundialero.
+      </p>
+
+      <div class="view-home__actions">
+        <a href="/predicciones" class="view-home__cta" data-cta>
+          <span class="view-home__cta-label">Jugar</span>
+          <span class="view-home__cta-arrow">→</span>
+        </a>
+        <a href="/reglas" class="view-home__secondary">
+          <span>Ver reglas</span>
+        </a>
+      </div>
+    </div>
+
+    <TrophyIntro />
+  </div>
+
+  <div class="view-home__ticker" aria-hidden="true">
+    <div class="view-home__ticker-track">
+      {tickerTeams.map((t) => (
+        <span class="view-home__ticker-item">
+          <img class="view-home__ticker-flag" src={`/flags/${t.id}.png`} alt="" loading="lazy" decoding="async" />
+          {t.name}
+        </span>
+      ))}
+      {tickerTeams.map((t) => (
+        <span class="view-home__ticker-item">
+          <img class="view-home__ticker-flag" src={`/flags/${t.id}.png`} alt="" loading="lazy" decoding="async" />
+          {t.name}
+        </span>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/homeMotion").then(({ initHomeMotion }) => {
+    initHomeMotion();
+  });
+</script>

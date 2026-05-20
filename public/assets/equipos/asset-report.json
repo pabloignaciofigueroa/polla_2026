@@ -1,0 +1,349 @@
+{
+  "totalTeamsInJson": 48,
+  "totalRawImages": 48,
+  "webpGenerated": 48,
+  "pngFallbacks": 48,
+  "missingTeams": [],
+  "extraImages": [],
+  "warnings": [],
+  "totalSavedKB": 111020,
+  "perTeam": {
+    "bosnia-y-herzegovina": {
+      "source": "Bosnia_y_Herzegovina.png",
+      "sizeOriginal": 2677863,
+      "sizeOptimized": 106254,
+      "sizeRetina": 260178,
+      "dimensions": "1086x1448"
+    },
+    "turquia": {
+      "source": "Turquia.png",
+      "sizeOriginal": 2460766,
+      "sizeOptimized": 87018,
+      "sizeRetina": 207340,
+      "dimensions": "1086x1448"
+    },
+    "suecia": {
+      "source": "Suecia.png",
+      "sizeOriginal": 2390938,
+      "sizeOptimized": 86812,
+      "sizeRetina": 207604,
+      "dimensions": "1086x1448"
+    },
+    "republica-checa": {
+      "source": "Republica_Checa.png",
+      "sizeOriginal": 2488867,
+      "sizeOptimized": 82604,
+      "sizeRetina": 196364,
+      "dimensions": "1086x1448"
+    },
+    "rd-del-congo": {
+      "source": "RD_Congo.png",
+      "sizeOriginal": 2276069,
+      "sizeOptimized": 72384,
+      "sizeRetina": 176158,
+      "dimensions": "1086x1448"
+    },
+    "irak": {
+      "source": "Irak.png",
+      "sizeOriginal": 2438345,
+      "sizeOptimized": 80782,
+      "sizeRetina": 197264,
+      "dimensions": "1086x1448"
+    },
+    "canada": {
+      "source": "Canada.png",
+      "sizeOriginal": 2585542,
+      "sizeOptimized": 96374,
+      "sizeRetina": 234684,
+      "dimensions": "1086x1448"
+    },
+    "mexico": {
+      "source": "Mexico.png",
+      "sizeOriginal": 2846696,
+      "sizeOptimized": 112142,
+      "sizeRetina": 288008,
+      "dimensions": "1086x1448"
+    },
+    "estados-unidos": {
+      "source": "Estados_Unidos.png",
+      "sizeOriginal": 2555765,
+      "sizeOptimized": 84080,
+      "sizeRetina": 214016,
+      "dimensions": "1086x1448"
+    },
+    "austria": {
+      "source": "Austria.png",
+      "sizeOriginal": 2418126,
+      "sizeOptimized": 79882,
+      "sizeRetina": 200868,
+      "dimensions": "1086x1448"
+    },
+    "belgica": {
+      "source": "Belgica.png",
+      "sizeOriginal": 2339953,
+      "sizeOptimized": 85256,
+      "sizeRetina": 187528,
+      "dimensions": "1086x1448"
+    },
+    "croacia": {
+      "source": "Croacia.png",
+      "sizeOriginal": 2550489,
+      "sizeOptimized": 91246,
+      "sizeRetina": 225462,
+      "dimensions": "1086x1448"
+    },
+    "inglaterra": {
+      "source": "Inglaterra.png",
+      "sizeOriginal": 2565167,
+      "sizeOptimized": 91284,
+      "sizeRetina": 234708,
+      "dimensions": "1086x1448"
+    },
+    "francia": {
+      "source": "francia.png",
+      "sizeOriginal": 2249814,
+      "sizeOptimized": 58480,
+      "sizeRetina": 148172,
+      "dimensions": "1086x1448"
+    },
+    "alemania": {
+      "source": "Alemania.png",
+      "sizeOriginal": 2496991,
+      "sizeOptimized": 96588,
+      "sizeRetina": 217288,
+      "dimensions": "1086x1448"
+    },
+    "paises-bajos": {
+      "source": "Países_Bajos.png",
+      "sizeOriginal": 2336542,
+      "sizeOptimized": 86730,
+      "sizeRetina": 200678,
+      "dimensions": "1086x1448"
+    },
+    "noruega": {
+      "source": "Noruega.png",
+      "sizeOriginal": 2337547,
+      "sizeOptimized": 79214,
+      "sizeRetina": 183428,
+      "dimensions": "1086x1448"
+    },
+    "portugal": {
+      "source": "portugal.png",
+      "sizeOriginal": 2396064,
+      "sizeOptimized": 80576,
+      "sizeRetina": 190322,
+      "dimensions": "1086x1448"
+    },
+    "escocia": {
+      "source": "Escocia.png",
+      "sizeOriginal": 2483688,
+      "sizeOptimized": 74130,
+      "sizeRetina": 179382,
+      "dimensions": "1086x1448"
+    },
+    "espana": {
+      "source": "españa.png",
+      "sizeOriginal": 2337371,
+      "sizeOptimized": 90750,
+      "sizeRetina": 197160,
+      "dimensions": "1086x1448"
+    },
+    "suiza": {
+      "source": "Suiza.png",
+      "sizeOriginal": 2482427,
+      "sizeOptimized": 88670,
+      "sizeRetina": 207512,
+      "dimensions": "1086x1448"
+    },
+    "argentina": {
+      "source": "argentina.png",
+      "sizeOriginal": 1702995,
+      "sizeOptimized": 86158,
+      "sizeRetina": 149326,
+      "dimensions": "896x1200"
+    },
+    "brasil": {
+      "source": "Brasil.png",
+      "sizeOriginal": 2695581,
+      "sizeOptimized": 124630,
+      "sizeRetina": 289382,
+      "dimensions": "1086x1448"
+    },
+    "colombia": {
+      "source": "colombia.png",
+      "sizeOriginal": 2366894,
+      "sizeOptimized": 79554,
+      "sizeRetina": 186448,
+      "dimensions": "1086x1448"
+    },
+    "ecuador": {
+      "source": "Ecuador.png",
+      "sizeOriginal": 2458040,
+      "sizeOptimized": 85260,
+      "sizeRetina": 202748,
+      "dimensions": "1086x1448"
+    },
+    "paraguay": {
+      "source": "Paraguay.png",
+      "sizeOriginal": 2518608,
+      "sizeOptimized": 90166,
+      "sizeRetina": 203852,
+      "dimensions": "1086x1448"
+    },
+    "uruguay": {
+      "source": "uruguay.png",
+      "sizeOriginal": 2416908,
+      "sizeOptimized": 83380,
+      "sizeRetina": 192112,
+      "dimensions": "1086x1448"
+    },
+    "curazao": {
+      "source": "Curazao.png",
+      "sizeOriginal": 2474521,
+      "sizeOptimized": 95374,
+      "sizeRetina": 229308,
+      "dimensions": "1086x1448"
+    },
+    "haiti": {
+      "source": "Haiti.png",
+      "sizeOriginal": 2646071,
+      "sizeOptimized": 102292,
+      "sizeRetina": 248368,
+      "dimensions": "1086x1448"
+    },
+    "panama": {
+      "source": "Panama.png",
+      "sizeOriginal": 2304270,
+      "sizeOptimized": 79140,
+      "sizeRetina": 178674,
+      "dimensions": "1086x1448"
+    },
+    "argelia": {
+      "source": "Argelia.png",
+      "sizeOriginal": 2319444,
+      "sizeOptimized": 79464,
+      "sizeRetina": 186234,
+      "dimensions": "1086x1448"
+    },
+    "cabo-verde": {
+      "source": "cabo_verde.png",
+      "sizeOriginal": 2462678,
+      "sizeOptimized": 102638,
+      "sizeRetina": 235598,
+      "dimensions": "1086x1448"
+    },
+    "egipto": {
+      "source": "Egipto.png",
+      "sizeOriginal": 2449429,
+      "sizeOptimized": 95094,
+      "sizeRetina": 211350,
+      "dimensions": "1086x1448"
+    },
+    "ghana": {
+      "source": "Ghana.png",
+      "sizeOriginal": 2501703,
+      "sizeOptimized": 88800,
+      "sizeRetina": 212000,
+      "dimensions": "1086x1448"
+    },
+    "costa-de-marfil": {
+      "source": "Costa_de_Marfil.png",
+      "sizeOriginal": 2716059,
+      "sizeOptimized": 107490,
+      "sizeRetina": 268088,
+      "dimensions": "1086x1448"
+    },
+    "marruecos": {
+      "source": "marruecos.png",
+      "sizeOriginal": 2380102,
+      "sizeOptimized": 80564,
+      "sizeRetina": 189788,
+      "dimensions": "1086x1448"
+    },
+    "senegal": {
+      "source": "senegal.png",
+      "sizeOriginal": 2338484,
+      "sizeOptimized": 82416,
+      "sizeRetina": 187626,
+      "dimensions": "1086x1448"
+    },
+    "sudafrica": {
+      "source": "Sudafrica.png",
+      "sizeOriginal": 2713116,
+      "sizeOptimized": 116226,
+      "sizeRetina": 274828,
+      "dimensions": "1086x1448"
+    },
+    "tunez": {
+      "source": "Tunez.png",
+      "sizeOriginal": 2571773,
+      "sizeOptimized": 87670,
+      "sizeRetina": 216876,
+      "dimensions": "1086x1448"
+    },
+    "australia": {
+      "source": "Australia.png",
+      "sizeOriginal": 2707588,
+      "sizeOptimized": 98326,
+      "sizeRetina": 252262,
+      "dimensions": "1086x1448"
+    },
+    "iran": {
+      "source": "Iran.png",
+      "sizeOriginal": 2415486,
+      "sizeOptimized": 90286,
+      "sizeRetina": 197090,
+      "dimensions": "1086x1448"
+    },
+    "japon": {
+      "source": "Japon.png",
+      "sizeOriginal": 2474007,
+      "sizeOptimized": 90236,
+      "sizeRetina": 208588,
+      "dimensions": "1086x1448"
+    },
+    "jordania": {
+      "source": "jordania.png",
+      "sizeOriginal": 2514141,
+      "sizeOptimized": 79858,
+      "sizeRetina": 207764,
+      "dimensions": "1086x1448"
+    },
+    "qatar": {
+      "source": "Catar.png",
+      "sizeOriginal": 2437263,
+      "sizeOptimized": 68682,
+      "sizeRetina": 169944,
+      "dimensions": "1086x1448"
+    },
+    "arabia-saudita": {
+      "source": "arabia_saudi.png",
+      "sizeOriginal": 2400890,
+      "sizeOptimized": 94982,
+      "sizeRetina": 206732,
+      "dimensions": "1086x1448"
+    },
+    "corea-del-sur": {
+      "source": "Corea_del_Sur.png",
+      "sizeOriginal": 2697840,
+      "sizeOptimized": 93270,
+      "sizeRetina": 237882,
+      "dimensions": "1086x1448"
+    },
+    "uzbekistan": {
+      "source": "Uzbekistan.png",
+      "sizeOriginal": 2233228,
+      "sizeOptimized": 69264,
+      "sizeRetina": 151412,
+      "dimensions": "1086x1448"
+    },
+    "nueva-zelanda": {
+      "source": "Nueva_Zelanda.png",
+      "sizeOriginal": 2293662,
+      "sizeOptimized": 78944,
+      "sizeRetina": 175132,
+      "dimensions": "1086x1448"
+    }
+  },
+  "generatedAt": "2026-05-20T00:53:02.562Z"
+}

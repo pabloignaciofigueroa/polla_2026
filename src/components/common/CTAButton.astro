@@ -1,0 +1,32 @@
+---
+interface Props {
+  href: string;
+  label: string;
+}
+const { href, label } = Astro.props;
+---
+
+<a href={href} class="cta">
+  <span class="cta__label">{label}</span>
+  <span class="cta__arrow">→</span>
+</a>
+
+<style>
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-3);
+    padding: var(--sp-4) var(--sp-7);
+    font-family: var(--font-display);
+    font-size: var(--fs-xl);
+    letter-spacing: var(--ls-wide);
+    text-transform: uppercase;
+    color: #0a0a0a;
+    background: linear-gradient(180deg, #ffe88a 0%, #ffd166 50%, #c89614 100%);
+    border-radius: var(--r-pill);
+    box-shadow: 0 8px 0 #6b4a0a, 0 16px 36px rgba(255, 209, 102, 0.35);
+    transition: transform 0.18s var(--ease-arcade);
+  }
+  .cta:hover { transform: translateY(-3px) scale(1.03); }
+  .cta:active { transform: translateY(4px); box-shadow: 0 2px 0 #6b4a0a; }
+</style>

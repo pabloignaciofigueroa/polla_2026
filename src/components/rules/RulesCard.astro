@@ -1,0 +1,16 @@
+---
+interface Props {
+  title: string;
+  icon?: string;
+  highlight?: boolean;
+}
+const { title, icon, highlight = false } = Astro.props;
+---
+
+<article class={`rules-card${highlight ? " lone-wolf" : ""}`}>
+  <header class="rules-card__heading">
+    {icon && <span class="lone-wolf__icon" style="margin-right:.5rem">{icon}</span>}
+    <span>{title}</span>
+  </header>
+  <slot />
+</article>

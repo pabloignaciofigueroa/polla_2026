@@ -1,0 +1,27 @@
+---
+import "@styles/views/predicciones.css";
+import CharacterScreenIsland from "@components/character-select/CharacterScreenIsland.tsx";
+import FlagRibbon from "@components/common/FlagRibbon.astro";
+---
+
+<section class="view-predicciones view-character-select" data-section="predicciones">
+  <div class="view-predicciones__grid"></div>
+  <FlagRibbon section="predicciones" />
+
+  <div class="view-predicciones__inner">
+    <header class="view-predicciones__header">
+      <h1 class="view-predicciones__title">Elige personaje</h1>
+      <p class="view-predicciones__subtitle">
+        Escoge tu jugador SECPLAN antes de entrar a la cabina
+      </p>
+    </header>
+
+    <CharacterScreenIsland client:only="react" />
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/prediccionesMotion").then(({ initPrediccionesMotion }) => {
+    initPrediccionesMotion();
+  });
+</script>

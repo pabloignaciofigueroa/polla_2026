@@ -1,0 +1,17 @@
+---
+interface Props { confirmedAt?: string; }
+const { confirmedAt } = Astro.props;
+const date = confirmedAt ? new Date(confirmedAt).toLocaleString("es-CL") : "ya";
+---
+
+<div class="lock-notice">
+  <div class="lock-notice__icon">🔒</div>
+  <h2 class="lock-notice__title">Predicciones bloqueadas</h2>
+  <p class="lock-notice__text">
+    Tus apuestas quedaron registradas el {date}.<br />
+    Ahora ya puedes espiar las predicciones de los demás. Que comience el show.
+  </p>
+  <a href="/ranking" class="lock-notice__link">
+    Ver ranking →
+  </a>
+</div>

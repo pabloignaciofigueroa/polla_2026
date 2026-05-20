@@ -1,0 +1,35 @@
+---
+import "@styles/views/equipos.css";
+import TeamGrid from "@components/equipos/TeamGrid.astro";
+import TeamDetailPanel from "@components/equipos/TeamDetailPanel.astro";
+import { TOTAL_EQUIPOS } from "@data/equipos";
+---
+
+<section class="view-equipos" data-section="equipos">
+  <div class="view-equipos__bg" aria-hidden="true">
+    <span class="view-equipos__grid"></span>
+    <span class="view-equipos__halo view-equipos__halo--a"></span>
+    <span class="view-equipos__halo view-equipos__halo--b"></span>
+  </div>
+
+  <div class="view-equipos__inner">
+    <header class="view-equipos__header">
+      <span class="view-equipos__eyebrow">Las {TOTAL_EQUIPOS} selecciones · Mundial 2026</span>
+      <h1 class="view-equipos__title">El Album</h1>
+      <p class="view-equipos__subtitle">
+        12 grupos · {TOTAL_EQUIPOS} selecciones · miniaturas enfocadas en rostros,
+        ficha individual y lectura rapida para votar mejor.
+      </p>
+    </header>
+
+    <TeamGrid />
+  </div>
+
+  <TeamDetailPanel />
+</section>
+
+<script>
+  import("@scripts/views/equiposMotion").then(({ initEquiposMotion }) => {
+    initEquiposMotion();
+  });
+</script>

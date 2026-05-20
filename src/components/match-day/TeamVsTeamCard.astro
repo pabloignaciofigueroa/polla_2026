@@ -1,0 +1,12 @@
+---
+import { getTeam } from "@data/worldcup/teams";
+interface Props { homeId: string; awayId: string; }
+const { homeId, awayId } = Astro.props;
+const home = getTeam(homeId)!;
+const away = getTeam(awayId)!;
+---
+<div class="vs-card">
+  <div class="vs-card__team"><div class="vs-card__flag">{home.flagEmoji}</div><div class="vs-card__name">{home.shortName}</div></div>
+  <div class="vs-card__vs">VS</div>
+  <div class="vs-card__team"><div class="vs-card__flag">{away.flagEmoji}</div><div class="vs-card__name">{away.shortName}</div></div>
+</div>

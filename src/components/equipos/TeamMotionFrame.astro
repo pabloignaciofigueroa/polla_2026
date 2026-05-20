@@ -1,0 +1,73 @@
+---
+/**
+ * Wrapper decorativo para la imagen del equipo.
+ * Inyecta un SVG con gradient + shine overlay que se anima en hover (CSS) y
+ * en `data-shine="run"` para el momento de entrada (controlado por motion).
+ *
+ * Render-shape:
+ *   <TeamMotionFrame src={image} alt={seleccion} toneGlow={team.toneGlow} retina={imageRetina}>
+ */
+interface Props {
+  src: string;
+  alt: string;
+  retina?: string;
+  fallback?: string;
+  toneGlow?: string;
+  class?: string;
+  size?: "card" | "panel";
+  loading?: "lazy" | "eager";
+}
+
+const {
+  src,
+  alt,
+  retina,
+  fallback,
+  toneGlow = "rgba(255, 209, 102, 0.5)",
+  class: extraClass = "",
+  size = "card",
+  loading = "lazy",
+} = Astro.props;
+
+const srcset = retina ? `${src} 1x, ${retina} 2x` : undefined;
+---
+
+<figure
+  class:list={["team-frame", `team-frame--${size}`, extraClass]}
+  style={`--tone-glow: ${toneGlow}`}
+>
+  <span class="team-frame__halo" aria-hidden="true"></span>
+  <span class="team-frame__shine" aria-hidden="true"></span>
+  <picture class="team-frame__pic">
+    {fallback ? <source srcset={fallback} type="image/png" /> : null}
+    <img
+      class="team-frame__img"
+      src={src}
+      srcset={srcset}
+      alt={alt}
+      loading={loading}
+      decoding="async"
+      draggable={false}
+    />
+  </picture>
+  <svg
+    class="team-frame__corner"
+    viewBox="0 0 80 80"
+    fill="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 4 Q0 0 4 0 L34 0"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-linecap="round"
+    />
+    <path
+      d="M0 4 L0 34"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-linecap="round"
+    />
+    <circle cx="0" cy="0" r="2" fill="currentColor" />
+  </svg>
+</figure>

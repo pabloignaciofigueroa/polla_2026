@@ -1,0 +1,28 @@
+---
+interface Props {
+  section?: string;
+}
+const { section = "home" } = Astro.props;
+---
+
+<div class="app-shell" data-section={section}>
+  <div class="app-shell__topbar">
+    <slot name="topbar" />
+  </div>
+  <main class="app-shell__main">
+    <div class="page-transition" id="page-transition">
+      <slot />
+    </div>
+  </main>
+</div>
+
+<style>
+  .app-shell[data-section="home"] { --section-accent: var(--home-accent); }
+  .app-shell[data-section="predicciones"] { --section-accent: var(--pred-accent); }
+  .app-shell[data-section="reglas"] { --section-accent: var(--rules-accent); }
+  .app-shell[data-section="estadisticas"] { --section-accent: var(--stats-accent); }
+  .app-shell[data-section="partido-fecha"] { --section-accent: var(--match-accent-a); }
+  .app-shell[data-section="ranking"] { --section-accent: var(--rank-accent); }
+  .app-shell[data-section="admin"] { --section-accent: var(--admin-accent); }
+  .app-shell[data-section="equipos"] { --section-accent: var(--equipos-accent); }
+</style>

@@ -1,0 +1,31 @@
+---
+/**
+ * Panel "INSERT COIN" estilo arcade — flota en home como detalle decorativo.
+ */
+---
+
+<div class="arcade-start">
+  <span class="arcade-start__coin">●</span>
+  <span class="arcade-start__label">INSERT COIN</span>
+</div>
+
+<style>
+  .arcade-start {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-3);
+    padding: var(--sp-2) var(--sp-4);
+    border: 1.5px solid rgba(255, 209, 102, 0.4);
+    border-radius: var(--r-sm);
+    font-family: var(--font-arcade);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.15em;
+    color: var(--c-gold);
+    background: rgba(0, 0, 0, 0.45);
+  }
+  .arcade-start__coin {
+    color: var(--c-gold);
+    animation: arcade-blink 1s infinite;
+  }
+  @keyframes arcade-blink { 50% { opacity: 0.2; } }
+</style>

@@ -1,0 +1,16 @@
+---
+import { getFeaturedMatch } from "@data/worldcup/matches";
+import { getStadium } from "@data/worldcup/stadiums";
+
+const match = getFeaturedMatch();
+const stadium = getStadium(match.venueId);
+---
+
+{stadium && (
+  <div style="padding: var(--sp-4); background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--r-md); display:flex; flex-direction:column; gap: var(--sp-2);">
+    <span style="font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: var(--ls-mega); text-transform: uppercase; color: rgba(255,232,235,0.6);">Estadio</span>
+    <span style="font-family: var(--font-display); font-size: var(--fs-xl); letter-spacing: var(--ls-wide);">{stadium.name}</span>
+    <span style="color: rgba(255,232,235,0.78);">{stadium.city}, {stadium.country}</span>
+    <span style="color: rgba(255,232,235,0.5); font-family: var(--font-mono); font-size: var(--fs-xs);">Capacidad: {stadium.capacity.toLocaleString("es-CL")}</span>
+  </div>
+)}

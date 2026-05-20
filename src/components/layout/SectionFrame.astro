@@ -1,0 +1,20 @@
+---
+interface Props {
+  section: string;
+  fullBleed?: boolean;
+}
+const { section, fullBleed = false } = Astro.props;
+---
+
+<section class={`section-frame view-${section}`} data-section={section}>
+  <div class="section-frame__bg" data-bg-layer></div>
+  <div class={`section-frame__content${fullBleed ? " section-frame__content--full" : ""}`}>
+    <slot />
+  </div>
+</section>
+
+<style>
+  .section-frame__content--full {
+    max-width: none;
+  }
+</style>

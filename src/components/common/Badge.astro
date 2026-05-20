@@ -1,0 +1,30 @@
+---
+interface Props {
+  tone?: "default" | "accent" | "muted";
+}
+const { tone = "default" } = Astro.props;
+---
+
+<span class={`badge badge--${tone}`}>
+  <slot />
+</span>
+
+<style>
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: var(--r-pill);
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: var(--ls-mega);
+    text-transform: uppercase;
+  }
+  .badge--default { background: rgba(255, 255, 255, 0.08); color: var(--c-fg); }
+  .badge--accent {
+    background: color-mix(in srgb, var(--section-accent, var(--c-gold)) 18%, transparent);
+    color: var(--section-accent, var(--c-gold));
+  }
+  .badge--muted { background: rgba(255, 255, 255, 0.04); color: var(--c-fg-dim); }
+</style>

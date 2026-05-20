@@ -1,0 +1,19 @@
+---
+import "@styles/views/admin.css";
+import AdminGateIsland from "@components/admin/AdminGateIsland.tsx";
+import FlagRibbon from "@components/common/FlagRibbon.astro";
+---
+
+<section class="view-admin" data-section="admin">
+  <FlagRibbon section="admin" />
+  <div class="view-admin__inner">
+    <h1 class="view-admin__title">admin panel</h1>
+    <AdminGateIsland client:only="react" />
+  </div>
+</section>
+
+<script>
+  import("@scripts/views/adminMotion").then(({ initAdminMotion }) => {
+    initAdminMotion();
+  });
+</script>

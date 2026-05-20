@@ -1,0 +1,100 @@
+---
+import { teams } from "@data/equipos";
+
+const panelTeams = teams.map((team) => ({
+  id: team.id,
+  seleccion: team.seleccion,
+  confederacion: team.confederacion,
+  groupCode: team.groupCode,
+  formaciones: team.formaciones,
+  titulo: team.titulo,
+  informacion_terciaria: team.informacion_terciaria,
+  especial: team.especial,
+  image: team.image,
+  imageRetina: team.imageRetina,
+  fallbackImage: team.fallbackImage,
+  toneGlow: team.toneGlow,
+  esFavorito: team.esFavorito,
+}));
+---
+
+<aside
+  class="team-panel"
+  data-team-panel
+  data-open="false"
+  aria-hidden="true"
+  aria-label="Ficha de equipo"
+  role="dialog"
+>
+  <div class="team-panel__backdrop" data-team-panel-backdrop></div>
+  <div class="team-panel__sheet" data-team-panel-sheet>
+    <div class="team-panel__handle" data-team-panel-handle aria-hidden="true"></div>
+
+    <button
+      class="team-panel__close"
+      type="button"
+      data-team-panel-close
+      aria-label="Cerrar ficha"
+    >
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M5 5 L19 19 M19 5 L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </button>
+
+    <div class="team-panel__scroll">
+      <article class="team-panel__content" data-team-content style="--card-tone-glow: rgba(255, 209, 102, 0.5)">
+        <header class="team-panel__header">
+          <figure class="team-frame team-frame--panel team-panel__frame">
+            <picture class="team-frame__pic">
+              <source data-team-source type="image/webp" />
+              <img class="team-frame__img" data-team-image alt="" loading="eager" decoding="async" />
+            </picture>
+            <span class="team-frame__halo" aria-hidden="true"></span>
+            <span class="team-frame__shine" aria-hidden="true"></span>
+          </figure>
+
+          <div class="team-panel__title-block">
+            <span class="team-panel__eyebrow" data-team-eyebrow></span>
+            <h2 class="team-panel__name" data-team-name></h2>
+            <p class="team-panel__hook" data-team-hook></p>
+          </div>
+        </header>
+
+        <p class="team-panel__terciaria" data-team-tertiary></p>
+
+        <div class="team-panel__pair">
+          <div class="team-panel__cell team-panel__cell--good">
+            <span class="team-panel__cell-label">Fortaleza</span>
+            <p data-team-strength></p>
+          </div>
+          <div class="team-panel__cell team-panel__cell--risk">
+            <span class="team-panel__cell-label">Riesgo</span>
+            <p data-team-risk></p>
+          </div>
+        </div>
+
+        <section class="team-panel__section">
+          <h3 class="team-panel__section-title">Jugadores clave</h3>
+          <ul class="team-panel__players" data-team-players></ul>
+        </section>
+
+        <section class="team-panel__section">
+          <h3 class="team-panel__section-title">Formacion</h3>
+          <div class="team-panel__formations" data-team-formations></div>
+        </section>
+
+        <section class="team-panel__section">
+          <h3 class="team-panel__section-title">Estilo</h3>
+          <ul class="team-panel__tags" data-team-tags></ul>
+          <p class="team-panel__tone">
+            <span>Tono visual:</span> <span data-team-tone></span>
+          </p>
+        </section>
+      </article>
+    </div>
+
+    <span class="team-panel__shine" aria-hidden="true"></span>
+  </div>
+</aside>
+
+<script type="application/json" id="equipos-panel-data" set:html={JSON.stringify(panelTeams)} />

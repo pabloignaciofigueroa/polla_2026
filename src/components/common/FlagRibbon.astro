@@ -1,0 +1,24 @@
+---
+import { TEAMS } from "@data/worldcup/teams";
+
+interface Props {
+  section: string;
+}
+
+const { section } = Astro.props;
+const ribbonTeams = [...TEAMS, ...TEAMS];
+---
+
+<div class={`flag-ribbon flag-ribbon--${section}`} aria-hidden="true">
+  <div class="flag-ribbon__track">
+    {ribbonTeams.map((team, index) => (
+      <img
+        class="flag-ribbon__flag"
+        src={`/flags/${team.id}.png`}
+        alt=""
+        loading={index < 12 ? "eager" : "lazy"}
+        decoding="async"
+      />
+    ))}
+  </div>
+</div>

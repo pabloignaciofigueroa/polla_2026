@@ -1,0 +1,82 @@
+/* ===================== TIPOGRAFÍA ===================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Press+Start+2P&display=swap");
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--c-fg);
+}
+
+h1 {
+  font-size: var(--fs-3xl);
+  letter-spacing: var(--ls-wide);
+}
+
+h2 {
+  font-size: var(--fs-2xl);
+  letter-spacing: var(--ls-wide);
+}
+
+h3 {
+  font-size: var(--fs-xl);
+}
+
+h4 {
+  font-size: var(--fs-lg);
+}
+
+p {
+  font-family: var(--font-ui);
+  font-size: var(--fs-base);
+  line-height: var(--lh-base);
+  color: var(--c-fg-muted);
+}
+
+small {
+  font-size: var(--fs-sm);
+  color: var(--c-fg-dim);
+}
+
+code,
+pre,
+kbd {
+  font-family: var(--font-mono);
+}
+
+.t-display {
+  font-family: var(--font-display);
+  letter-spacing: var(--ls-mega);
+  text-transform: uppercase;
+}
+
+.t-arcade {
+  font-family: var(--font-arcade);
+  letter-spacing: var(--ls-wide);
+}
+
+.t-mono {
+  font-family: var(--font-mono);
+}
+
+.t-eyebrow {
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-mega);
+  text-transform: uppercase;
+  color: var(--c-fg-dim);
+}
+
+.t-mega {
+  font-family: var(--font-display);
+  font-size: var(--fs-mega);
+  line-height: 0.9;
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+}

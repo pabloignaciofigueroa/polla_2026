@@ -1,0 +1,29 @@
+---
+import TeamCard from "@components/equipos/TeamCard.astro";
+import { teams } from "@data/equipos";
+import { GROUP_CODES } from "@data/worldcup/groups";
+
+const teamsByGroup = GROUP_CODES.map((code) => ({
+  code,
+  teams: teams.filter((team) => team.groupCode === code),
+}));
+---
+
+<section class="team-grid-section" data-equipos-root>
+  <p class="team-grid-meta" data-team-counter aria-live="polite">
+    <strong>{teams.length}</strong> selecciones agrupadas por grupo mundialista
+  </p>
+
+  <div class="team-groups" data-team-grid>
+    {teamsByGroup.map((group) => (
+      <section class="team-group" data-team-group={group.code}>
+        <h2 class="team-group__title">Grupo {group.code}</h2>
+        <div class="team-group__grid">
+          {group.teams.map((team, index) => (
+            <TeamCard team={team} index={index} />
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</section>

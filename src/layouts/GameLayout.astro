@@ -1,0 +1,17 @@
+---
+/**
+ * Layout idéntico al main pero pensado para experiencias con menos crom UI
+ * (futuro: modo fullscreen del wizard, character select aislado, etc).
+ */
+import MainLayout from "./MainLayout.astro";
+
+interface Props {
+  title?: string;
+  section?: string;
+}
+const { title, section } = Astro.props;
+---
+
+<MainLayout title={title} section={section}>
+  <slot />
+</MainLayout>

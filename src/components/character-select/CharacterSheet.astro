@@ -1,0 +1,33 @@
+---
+import { CHARACTER_STATS } from "@data/secplan/characterStats";
+interface Props { characterId: string; }
+const { characterId } = Astro.props;
+const stat = CHARACTER_STATS.find((s) => s.characterId === characterId);
+---
+
+{stat && (
+  <div class="character-sheet">
+    <div class="character-sheet__row"><span>VELOCIDAD</span><strong>{stat.speed}</strong></div>
+    <div class="character-sheet__row"><span>POTENCIA</span><strong>{stat.power}</strong></div>
+    <div class="character-sheet__row"><span>SUERTE</span><strong>{stat.luck}</strong></div>
+    <div class="character-sheet__row"><span>VISIÓN</span><strong>{stat.vision}</strong></div>
+  </div>
+)}
+
+<style>
+  .character-sheet {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+  }
+  .character-sheet__row {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--sp-3);
+  }
+  .character-sheet__row strong {
+    color: var(--accent, var(--c-gold));
+  }
+</style>
